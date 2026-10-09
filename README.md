@@ -68,7 +68,7 @@
       <p>Browser-based design tool with a multi-layer canvas editor (drag, resize, rotate, z-index), Cloudinary asset pipeline, Google OAuth, and high-res PNG/JPEG export.</p>
       <p><sub>🧩 6 Mongoose models · 🖼️ Client-side rasterization</sub></p>
       <p><sub><code>React</code> <code>Express</code> <code>MongoDB</code> <code>Cloudinary</code> <code>Passport.js</code></sub></p>
-      <a href="https://mern-canva-navy.vercel.app">🔗 Live demo</a>
+      <a href="https://artboard-navy.vercel.app">🔗 Live demo</a>
     </td>
   </tr>
 </table>
