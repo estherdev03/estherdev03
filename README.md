@@ -58,7 +58,7 @@
       <h4>🍅 <a href="https://github.com/estherdev03/pomodoro-app">Pomodoro App</a></h4>
       <sub><b>Backend & Security</b></sub>
       <p>Full-stack focus tracker with a modular NestJS API, JWT auth, optional TOTP two-factor auth, and Google + GitHub OAuth2. Next.js BFF layer with httpOnly cookie proxying.</p>
-      <p><sub>🔐 15 REST endpoints · 🚢 Vercel + Railway deploy</sub></p>
+      <p><sub>🔐 16 REST endpoints · 🚢 Vercel + Railway deploy</sub></p>
       <p><sub><code>NestJS</code> <code>TypeORM</code> <code>PostgreSQL</code> <code>Docker</code> <code>Zustand</code></sub></p>
       <a href="https://pomodoro-murex-beta.vercel.app">🔗 Live demo</a>
     </td>
