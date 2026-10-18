@@ -63,7 +63,7 @@
       <a href="https://pomodoro-murex-beta.vercel.app">🔗 Live demo</a>
     </td>
     <td width="33%" valign="top">
-      <h4>🎨 <a href="https://github.com/estherdev03/mern-canva">MERN Canva</a></h4>
+      <h4>🎨 <a href="https://github.com/estherdev03/mern-canva">Artboard</a></h4>
       <sub><b>Full Stack & Graphics</b></sub>
       <p>Browser-based design tool with a multi-layer canvas editor (drag, resize, rotate, z-index), Cloudinary asset pipeline, Google OAuth, and high-res PNG/JPEG export.</p>
       <p><sub>🧩 6 Mongoose models · 🖼️ Client-side rasterization</sub></p>
