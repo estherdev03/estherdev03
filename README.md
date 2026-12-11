@@ -22,7 +22,7 @@
 <h3 align="left">👩‍💻 About Me</h3>
 
 <ul>
-  <li>🎓 Fourth-year <strong>Computer Science</strong> student (minor in Mathematics) at the <strong>University of Calgary</strong>, graduating May 2027</li>
+  <li>🎓 Fourth-year <strong>Computer Science</strong> student (minor in Mathematics) at the <strong>University of Calgary</strong></li>
   <li>🏅 Dean's Honors List (2023–2025) · President's Admission Scholarship · Weeratne Memorial Scholarship</li>
   <li>🚀 Junior software engineer building typed, well-tested systems, from REST APIs with 2FA/OAuth to hybrid-search RAG pipelines</li>
   <li>🛠️ Primary stack: <strong>TypeScript</strong> and <strong>Python</strong>, with NestJS, FastAPI, Next.js and PostgreSQL</li>
