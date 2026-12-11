@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <b>🎯 Actively seeking Winter 2027 Software Engineering Internships</b>
+  <b>🎯 Actively seeking Software Engineering Internships or Collaborations</b>
 </p>
 
 ###
@@ -134,8 +134,6 @@
 <p align="left"><b>DevOps & Cloud</b></p>
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo" title="Docker" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="40" alt="aws logo" title="AWS" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="40" alt="github actions logo" title="GitHub Actions" />
   &nbsp;&nbsp;
